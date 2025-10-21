@@ -1,0 +1,74 @@
+<html>
+	<head>
+		
+
+		<audio id='mus1' src='https://gjkimkopo-spec.github.io/music/I started a joke.mp3'></audio>
+		<audio id='mus2' src='https://gjkimkopo-spec.github.io/music/Audio_220926112002_Slice.mp3'></audio>
+		<audio id='mus3' src='https://gjkimkopo-spec.github.io/music/Audio_220927161933.mp3'></audio>
+
+
+		<script>
+			const player1 = document.getElementById('mus1');
+			const player2 = document.getElementById('mus2');
+			const player3 = document.getElementById('mus3');
+			function play1()
+			{
+				player1.currentTime=0;
+				player1.play();
+			}
+			function play2()
+			{
+				player2.currentTime=0;
+				player2.play();
+			}
+			function play3()
+			{
+				player3.currentTime=0;
+				player3.play();
+			}
+
+
+			function stop()
+			{
+				player1.pause();
+				player1.currentTime=0;
+				player2.pause();
+				player2.currentTime=0;
+				player3.pause();
+				player3.currentTime=0;		
+			}
+		</script>
+		<style>
+			body{
+				text-align:center;
+				background-color:yellow;
+			}
+			#btn1{
+				width:20%;
+				height:15%;
+				color:red;
+				font-size:2em;
+			}
+			#title1{
+				color:green;
+				font-size:4em;
+			}
+			#title2{
+				color:pink;
+				font-size:3.5em;
+			}
+		</style>
+
+	</head>
+	<body>
+		<h1 id='title1'> 뮤직 플레이어 </h1>
+		<hr>
+		<button id='btn1' onclick='play1();'> MUSIC 1 </button>
+		<button id='btn1' onclick='play2();'> MUSIC 2 </button>
+		<button id='btn1' onclick='play3();'> MUSIC 3 </button>
+		<button id='btn1' onclick='stop();'> STOP </button>
+		<hr>
+		<h1 id='title2'> 작성자 : 홍 길 동 </h1>
+
+	</body>
+</html>
